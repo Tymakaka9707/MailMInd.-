@@ -1,0 +1,12 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.iml
+.DS_Store
+__MACOSX/
+.env
+.env.*

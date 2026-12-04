@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Email Reply Assistant</title>
+
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Email Reply Assistant</h2>
+
+    <p class="description">
+        Paste an email below and generate a professional reply.
+    </p>
+
+    <label for="emailText">Email</label>
+
+    <textarea
+            id="emailText"
+            placeholder="Paste the email you want to reply to here..."
+    ></textarea>
+
+    <label class="privacy-option">
+        <input type="checkbox" id="privacyMode" checked>
+        Enable privacy protection
+    </label>
+
+    <label for="tone">Reply Tone</label>
+
+    <select id="tone">
+        <option value="professional">Professional</option>
+        <option value="friendly">Friendly</option>
+        <option value="concise">Concise</option>
+    </select>
+
+    <button id="draftButton">
+        Draft Reply
+    </button>
+
+
+    <p id="status"></p>
+
+
+    <label for="replyText">Generated Reply</label>
+
+    <textarea
+            id="replyText"
+            placeholder="Your generated reply will appear here..."
+    ></textarea>
+    <button id="insertReplyButton">
+        Insert Reply into Gmail
+    </button>
+
+</div>
+
+
+<script src="popup.js"></script>
+
+</body>
+
+</html>
